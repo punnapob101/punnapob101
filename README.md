@@ -161,9 +161,13 @@ I am highly motivated to continuously develop my skills and take on new challeng
 - **Email:** [660673@hcu.ac.th](mailto:660673@hcu.ac.th)
 - **University:** [Huachiew Chalermprakiet University](https://www.hcu.ac.th)
 
-  <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00BBFA&height=200&section=header&text=Punnapob%20Roongwattanapak&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20Student%20|%20Developer&descSize=16&descAlignY=55&descColor=ffffff" width="100%" />
-</p><img width="245" height="183" alt="flmt1" src="https://github.com/user-attachments/assets/0337d37d-cd36-4c41-862e-b0fa3ac01318" />
 
 
+
+
+<p align="center">
+  <a href="https://github.com/punnapob101/punnapob101/stargazers">
+    <img src="https://img.shields.io/badge/SUPPORT_BY-STARRING_THIS_REPRO-FF512F?style=for-the-badge&logo=github&logoColor=white" alt="Like" />
+  </a>
+</p>
 
