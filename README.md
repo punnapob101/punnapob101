@@ -1,6 +1,8 @@
-  <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00BBFA&height=200&section=header&text=Punnapob%20Roongwattanapak&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20Student%20|%20Developer&descSize=16&descAlignY=55&descColor=ffffff" width="100%" />
 
+
+<p align="center">
+  <img width="500" alt="flmt1" src="https://github.com/user-attachments/assets/0337d37d-cd36-4c41-862e-b0fa3ac01318" />
+</p> 
 
 # 👋 Hi, I'm Punnapob Roongwattanapak (CT CAPTAIN)
 
@@ -21,10 +23,9 @@
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=0066FF&center=true&vCenter=true&width=800&lines=Success+comes+from+continuous+learning+and+development." alt="Typing Animation" /></a>
 </p>
 
-<p align="center">
-  <img width="500" alt="flmt1" src="https://github.com/user-attachments/assets/0337d37d-cd36-4c41-862e-b0fa3ac01318" />
-</p> 
-
+  <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00BBFA&height=200&section=header&text=Punnapob%20Roongwattanapak&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20Student%20|%20Developer&descSize=16&descAlignY=55&descColor=ffffff" width="100%" />
+    
 --- 
 
 ### 👤 About Me
