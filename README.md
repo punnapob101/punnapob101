@@ -160,8 +160,7 @@ I am highly motivated to continuously develop my skills and take on new challeng
 
 ### 📞 Contact
 - **Email:** [prpunnapob@gmail.com](mailto:prpunnapob@gmail.com)
-- **University Email:** [660673@hcu.ac.th](mailto:660673@hcu.ac.th)
-- **Line ID:** [122547122547](line://ti/p/~122547122547)
+- **Email:** [660673@hcu.ac.th](mailto:660673@hcu.ac.th)
 - **University:** [Huachiew Chalermprakiet University](https://www.hcu.ac.th)
 
 
