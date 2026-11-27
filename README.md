@@ -167,9 +167,3 @@ I am highly motivated to continuously develop my skills and take on new challeng
 
 
 
-<p align="center">
-  <a href="https://github.com/punnapob101/punnapob101/stargazers">
-    <img src="https://img.shields.io/badge/SUPPORT_BY-STARRING_THIS_REPRO-FF512F?style=for-the-badge&logo=github&logoColor=white" alt="Like" />
-  </a>
-</p>
-
