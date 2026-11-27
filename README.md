@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=00BBFA&height=200&section=header&text=Punnapob%20Roongwattanapak&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20Student%20|%20Developer&descSize=16&descAlignY=55&descColor=ffffff" width="100%" />
 </p>
 
-# 👋 Hi, I'm Punnapob Roongwattanapak (Captain)
+# 👋 Hi, I'm Punnapob Roongwattanapak (CT CAPTAIN)
 
 
 <table width="100%">
